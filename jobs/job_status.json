@@ -1,19 +1,23 @@
 {
   "status": "done",
   "message": "Training finished",
-  "job_id": "ef38c695-ea05-4d7b-b301-bdbde11a5e7e",
-  "updated_at": 1766997713.208013,
+  "job_id": "974f2a53-9764-45f8-a2c6-838a9c4f7aeb",
+  "updated_at": 1767017377.8153527,
   "metrics": {
-    "test_loss_scaled_mse": 0.010688850656151772,
-    "test_mae_scaled": 0.08656080067157745,
-    "mae": 60832.68359375,
-    "rmse": 72657.625,
-    "mape": 1919173.2421875,
-    "n_rows": 74.0,
+    "test_mse_scaled": 0.007865877822041512,
+    "test_mae_scaled": 0.06981856375932693,
+    "mae": 49066.66796875,
+    "rmse": 62328.87109375,
+    "mape": 36.7649108171463,
+    "smape": 43.85750591754913,
+    "train_rows": 48.0,
+    "test_rows": 25.0,
     "window": 12.0
   },
   "latest_prediction": {
-    "predicted_total_visitor_next_month": 136420.5,
-    "last_date_in_data": "2024-01-01"
+    "predicted_total_visitor_next_month": 154616.765625,
+    "last_date_in_data": "2024-01-01",
+    "forecast_horizon": 12.0,
+    "forforecast_series": []
   }
 }

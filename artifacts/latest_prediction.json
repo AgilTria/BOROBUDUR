@@ -1,4 +1,6 @@
 {
-  "predicted_total_visitor_next_month": 136420.5,
-  "last_date_in_data": "2024-01-01"
+  "predicted_total_visitor_next_month": 154616.765625,
+  "last_date_in_data": "2024-01-01",
+  "forecast_horizon": 12.0,
+  "forforecast_series": []
 }
